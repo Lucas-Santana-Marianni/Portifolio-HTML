@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página Pessoal - Lucas SM</title>
+    <link rel="stylesheet" href="att 5.css">
+</head>
+<body>
+    <header>
+        <h1>Lucas Santana Marianni</h1>
+    </header>
+
+    <div class="container">
+        <p><strong>Idade:</strong> 16 anos</p>
+        <p><strong>Sobre mim:</strong> Sou estudante de TI e gosto muito de banco de dados.</p>
+
+        <p><strong>Hobbies:</strong></p>
+        <ul>
+            <li>Tocar gaita</li>
+            <li>Jogar video game</li>
+            <li>Colecionar airsofts</li>
+            <li>Montar cubo mágico</li>
+            <li>Pretendo aprender a tocar violão futuramente</li>
+        </ul>
+
+        <p><strong>Interesses profissionais:</strong></p>
+        <ul>
+            <li>Bancos de dados e SQL</li>
+        </ul>
+
+        <p><strong>Cidade:</strong> Florianópolis, Brasil</p>
+    </div>
+
+    <footer>
+        <p>© 2025 Lucas Santana Marianni — Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
